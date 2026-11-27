@@ -1,0 +1,7 @@
+{
+  "name": "Blinkit",
+  "dataColors": ["#F8CB46", "#0C831F", "#2F6FBF", "#F58518", "#8BC34A", "#9E9E9E"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#F8CB46"
+}
