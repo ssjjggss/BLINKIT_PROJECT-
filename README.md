@@ -158,6 +158,4 @@ Include demand forecasting using time-series models.
 Publish the report to Power BI Service with scheduled refresh.
 👤 Author
 
-Your Name 📧 your.email@example.com 🔗 LinkedIn | 💻 GitHub
-
 ⭐ If you found this project useful, please consider giving it a star!
